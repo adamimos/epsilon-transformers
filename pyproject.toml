@@ -19,7 +19,7 @@ dependencies = [
     "wandb",
     "scikit-learn",
     "plotly",
-    "transformer_lens",
+    "transformer_lens<4",
     "pytest",
     "PyDrive",
     "black",
